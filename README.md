@@ -4,8 +4,7 @@ A 1D CNN that sorts single ECG heartbeats into 5 classes.
 
 ![App screenshot](app_screenshot.png)
 
-**Live demo:** [# ecg-heartbeat-classifier
-Classifies ECG heartbeats into 5 classes using a 1D CNN](https://ecg-heartbeat-classifier-ah692qc3becna32chkx6wx.streamlit.app/)
+**Live demo:** https://ecg-heartbeat-classifier-ah692qc3becna32chkx6wx.streamlit.app/
 
 > Not a diagnostic or clinical decision tool.
 
