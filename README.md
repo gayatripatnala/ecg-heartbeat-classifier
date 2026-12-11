@@ -51,4 +51,4 @@ Final model on the test set: accuracy 0.976, macro recall 0.895.
 - Model scores are not calibrated probabilities.
 
 ## Next steps
-Split by patient using the original PhysioNet records and measure the drop.
+Find out why S and F beats fail on new patients, starting with per-patient errors.
