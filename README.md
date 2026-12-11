@@ -44,6 +44,19 @@ Final model on the test set: accuracy 0.976, macro recall 0.895.
 
 ![Confusion matrix](confusion_matrix.png)
 
+## Upload a raw recording
+The app reads a WFDB `.hea` and `.dat` pair, detects R peaks, classifies each beat
+and shows a Grad-CAM highlight. This uses a separate model trained on MIT-BIH DS1.
+Beat detection accuracy has not been measured.
+
+![Upload demo](upload_demo.png)
+
+## What the model looks at
+In four example beats, the highlight sat mainly at the start of the QRS complex,
+with little on the P wave. Four examples are only a hint.
+
+![Grad-CAM examples](gradcam.png)
+
 ## Limitations
 - Data is not split by patient, so scores on new patients are likely lower.
 - 18% of S and 17% of F test beats were predicted as N.
